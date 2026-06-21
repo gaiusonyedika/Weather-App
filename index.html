@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>🌤Weather App</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+       
+        <!-- Semantic <header> -->
+        <header>
+            <h1>Weather App</h1>
+            <div class="search-container">
+                <input
+                   type="text"
+                   id="city-input"
+                   placeholder="Lagos"
+                   aria-label="City name">
+                <button id="search-btn">Search</button>   
+            </div>
+        </header>
+             
+           <!-- Semantic <main> -->
+        <main>
+            <!-- Error Message Area -->
+             <section id="errorSection" class="error-section">
+                 <p id="errorMessage"></p>
+             </section>
+
+             <!-- Display area for current Weather -->
+              <section id="current-weather">
+                <div class="weather-info">
+                    <h3 id="city-name">Lagos,Nigeria</h3>
+                    <p id="country"></p>
+                    <div class="temperature">
+                        <img id="weatherIcon" src="" alt="☀">
+                        <span id="temperature">32C</span>
+                    </div>
+                    <p id="weather-description">Sunny . feels like 36C</p>
+                </div>
+              </section>
+
+              <!-- Weather Stats showing humidity, wind speed, and UV index -->
+               <section id="weather-stats">
+                <div class="stats-row">
+                    <div class="stat-card">
+                        <h3>Humidity</h3>
+                        <p id="humidity">78%</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <h3>Wind Speed</h3>
+                        <p id="wind-speed">14km/h</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <h3>UV Index</h3>
+                        <p id="uv-index">High</p>
+                    </div>
+                </div>
+               </section>
+
+               <!-- 5 Day Forcast -->
+                <section id="forcast">
+                    <h2>5-Day Forcast</h2>
+                    <div id="forcast-container">
+                        <article class="forcast-card">
+                            <h3>Today</h3>
+                            <p class="forcast-description">☀</p>
+                            <p class="high-temp">32</p>
+                            <p class="low-temp">24</p>
+                        </article>
+
+                        <article class="forcast-card">
+                            <h3>Tuesday</h3>
+                            <p class="forcast-description">☁</p>
+                            <p class="high-temp">31</p>
+                            <p class="low-temp">25</p>
+                        </article>
+
+                        <article class="forcast-card">
+                            <h3>Wednesday</h3>
+                            <p class="forcast-description">🌦</p>
+                            <p class="high-temp">28</p>
+                            <p class="low-temp">24</p>
+                        </article>
+
+                        <article class="forcast-card">
+                            <h3>Thrusday</h3>
+                            <p class="forcast-description">🌧</p>
+                            <p class="high-temp">27</p>
+                            <p class="low-temp">23</p>
+                        </article>
+
+                        <article class="forcast-card">
+                            <h3>Friday</h3>
+                            <p class="forcast-description">☀</p>
+                            <p class="gigh-temp">27</p>
+                            <p class="low-temp">26</p>
+                        </article>
+                        
+                        <!-- Forcast cards injected by JS -->
+                    </div>
+                </section>
+        </main>
+
+        <!-- <script> tag Linked at the bottom of the <body> -->
+    </body>
+</html>
